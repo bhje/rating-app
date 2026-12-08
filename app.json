@@ -32,6 +32,13 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow the app to use the device's camera to scan items.",
+          "barcodeScannerEnabled": true
+        }
       ]
     ],
     "experiments": {
